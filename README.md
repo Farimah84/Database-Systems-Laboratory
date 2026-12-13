@@ -31,8 +31,8 @@ The exercises cover fundamental and advanced database concepts, including databa
 ## Repository Structure
 
 ```text
-scripts/      Complete SQL practice scripts
-docs/         Additional documentation
+main      Complete SQL practice scripts
+docs         Additional documentation
 ```
 
 ## Usage
