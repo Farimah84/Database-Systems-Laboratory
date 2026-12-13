@@ -269,7 +269,7 @@ END;
 $$;
 
 -- EXEC
--- CALL sp_add_lead('Test Cafe', '021-9999', 1);
+CALL sp_add_lead('Test Cafe', '021-9999', 1);
 
 -- ALTER PROCEDURE
 CREATE OR REPLACE PROCEDURE sp_add_lead (p_name VARCHAR, p_phone VARCHAR, p_category_id INT)
@@ -281,7 +281,7 @@ BEGIN
 END;
 $$;
 
--- CALL sp_add_lead('  Test Cafe 2  ', '021-9998', 1);
+CALL sp_add_lead('  Test Cafe 2  ', '021-9998', 1);
 
 -- INOUT
 CREATE PROCEDURE sp_count_leads (INOUT p_total INT)
