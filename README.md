@@ -2,7 +2,7 @@
 A collection of SQL scripts, database exercises, and practical implementations using PostgreSQL.
 
 ## Overview
-This repository contains SQL practice scripts developed for academic database laboratory coursework and learning purposes.
+This repository contains SQL practice scripts developed for academic **database laboratory coursework** and learning purposes.
 The exercises cover fundamental and advanced database concepts, including database design, SQL queries, constraints, functions, procedures, views, and indexing.
 
 ## Topics Covered
